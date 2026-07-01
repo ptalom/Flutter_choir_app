@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "325128729212",
+    "project_id": "chorale-app-zj6hya",
+    "storage_bucket": "chorale-app-zj6hya.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:325128729212:android:33c7a47b8f6667d18f0ff9",
+        "android_client_info": {
+          "package_name": "com.example.chorale_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqCqGEFyZpIurUdVUSc62KD4Z1H9shB-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
